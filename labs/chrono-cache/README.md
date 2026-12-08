@@ -1,9 +1,7 @@
-# Chrono cache
+<h1>Chrono cache<a href="../../"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="64" align="right"></a></h1>
+<div align="center">
 
-<div align="center>
-
-![composer]()
-![redis]()
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white) &nbsp; ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 </div>
 
@@ -15,3 +13,4 @@ Cela consiste à :
 * Stocker des objets simples sousforme de Hashes ;
 * Automatiser le nettoyage de la mémoire grâce à l'expiration temporelle.
 
+Voici le [journal de session CLI](notes)
