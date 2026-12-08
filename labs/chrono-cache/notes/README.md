@@ -1,4 +1,4 @@
-# Journal de session CLI — ChronoCache (Redis 8)
+# Journal de session CLI — ChronoCache (Redis 8)<a href="../"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="64" align="right"></a>
 
 Ce journal est la trace commentée de mes manipulations de `redis-cli` et **Docker**, ainsi que les points de diagnostic relevés durant l'exécution.
 
