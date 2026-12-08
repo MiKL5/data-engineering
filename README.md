@@ -1,16 +1,21 @@
-<h1 align="center"><b>Data Engineering</b> <a href="https://github.com/MiKL5/"><img src="assets/iconDE.webp" alt="Data Engineering" align="right" height="64px"></a></h1>
+<h1><b>Data Engineering</b> <a href="https://github.com/MiKL5/"><img src="assets/iconDE.webp" alt="Data Engineering" align="right" height="64px"></a></h1>
 <div align="center">
+<!-- <a href="https://github.com/MiKL5/data-engineering/commits/master"><img src="https://img.shields.io/github/last-commit/MiKL5/data-engineering?style=flat&logo=github&cacheSeconds=3600" alt="Dernier commit"></a> &nbsp; <a href="https://github.com/MiKL5/data-engineering/blob/master/LICENSE"><img src="https://img.shields.io/github/license/MiKL5/data-engineering?style=flat&cacheSeconds=3600" alt="Licence"></a> -->
 
-<img src="https://img.shields.io/github/last-commit/MiKL5/data-engineering?style=flat" alt="Dernier commit"> &nbsp; <img src="https://img.shields.io/github/license/MiKL5/data-engineering?style=flat" alt="Licence"> &nbsp; <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-blue?style=flat" alt="Langue : français">
+<h3><i>Sans donnée fiable, il n'y a ni décision, ni modèle, ni produit.</i></h3>
 
-Le **Data Engineering** (ingénierie des données) regroupe l’architecture, la modélisation, l’ingestion, le stockage et l’orchestration des flux de données. Il garantit que des données fiables, structurées et performantes soient mises à disposition des usages analytiques (**Business Intelligence**), algorithmiques (**Data Science / IA**) et applicatifs.
+Le **Data Engineering** est la discipline qui rend les données _exploitables_ avant même qu'on ne les interroge. Elle conçoit les infrastructures qui **collectent**, **transforment**, **stockent** et **acheminent** l'information. Les analystes, les data scientists et les applications y puisent ensuite sans friction.
+
+Là où la Data Science cherche des réponses, le Data Engineering construit le terrain sur lequel elles deviennent possibles : des schémas rigoureux, des flux orchestrés, des bases performantes, une qualité mesurée et une conformité au **RGPD** pensée dès la conception.
+
+<small>**Ingestion** · **Modélisation** · **Stockage** · **Orchestration** · **Qualité** · **Gouvernance**</small>
 
 </div><br>
 
 ## **Gestion de Bases de Données**
 
-### Bases relationnelles (SQL)
-* <picture><source media="(prefers-color-scheme: dark)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_white_vertical_2026.png"><source media="(prefers-color-scheme: light)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png"><img src="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png" alt="MariaDB" height="20"></picture> [**MariaDB**](https://github.com/MiKL5/afpaDev) — SGBD relationnel open source, transactions ACID, modélisation relationnelle et requêtage SQL.
+### Bases relationnelles
+* <picture><source media="(prefers-color-scheme: dark)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_white_vertical_2026.png"><source media="(prefers-color-scheme: light)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png"><img src="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png" alt="MariaDB" height="20"></picture> [**MariaDB**](https://github.com/MiKL5/afpaDev) &nbsp;&nbsp;&nbsp; — SGBD relationnel open source, transactions ACID, modélisation relationnelle et requêtage SQL.
 * <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="20px"> [**PostgreSQL**](https://github.com/MiKL5/PostgreSQL) — SGBD relationnel-objet open source, transactions ACID, modélisation et requêtage SQL avancé.
 * <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="SQL Server" height="20px"> [**SQL Server**](https://github.com/MiKL5/SQLserver) — SGBD relationnel Microsoft, administration, procédures et requêtage T-SQL.
 
