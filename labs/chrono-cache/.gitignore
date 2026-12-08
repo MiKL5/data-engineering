@@ -1,0 +1,16 @@
+# Variables d'environnement et secrets locaux
+.env
+.env.*
+!.env.example
+
+# Données locales ou sauvegardes temporaires Redis
+*.rdb
+*.aof
+dump.rdb
+appendonlydir/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
