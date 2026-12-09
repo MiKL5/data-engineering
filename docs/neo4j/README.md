@@ -1,4 +1,4 @@
-# Neo4j<a href="../../"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="64" align="right"></a>
+# Neo4j<a href="https://github.com/MiKL5/data-engineering"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="64" align="right"></a>
 
 Neo4j est un SGBD NoSQL **orienté graphe**, stockant les données en **nœuds**, **relations** et **propriétés** plutôt que de tables ou de documents. Il suit le modèle du **graphe de propriétés**, garantit des transactions **ACID** et s'interroge avec le langage déclaratif **Cypher**. Il sert surtout quand la valeur est dans les connexions entre les données : réseaux, hiérarchies profondes, recommandations, graphes de connaissances.
 -
