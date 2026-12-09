@@ -19,7 +19,7 @@ Là où la Data Science cherche des réponses, le Data Engineering construit le 
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="20px"> [**MongoDB**](https://github.com/MiKL5/MongoDB) — Quand le schéma évolue plus vite que les migrations. Documents (modèle en JSON, stockage en BSON) flexibles et pipelines d'**agrégation** pour interroger des données hétérogènes.
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="20px"> **Redis** (_en exploration_) — La vitesse de la mémoire vive (*in-memory*). Cache, sessions et compteurs atomiques en clé-valeur, avec réponses en quelques millisecondes.
 ### Bases orientées graphe
-* <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="20px"> [**Neo4j**](https://github.com/MiKL5/docs/neo4j) — Quand la valeur est dans les relations. Modélisation en **graphe de propriétés**, requêtes **Cypher**, contraintes d'unicité, import idempotent et audit d'intégrité.
+* <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="20px"> [**Neo4j**](https://github.com/MiKL5/data-engineering/tree/master/docs/neo4j) — Quand la valeur est dans les relations. Modélisation en **graphe de propriétés**, requêtes **Cypher**, contraintes d'unicité, import idempotent et audit d'intégrité.
 
 <br><div align="center"><a href="#"><img src="assets/de.webp" alt="Data Engineering"></a></div><br><br>
 
