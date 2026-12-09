@@ -15,19 +15,19 @@ Là où la Data Science cherche des réponses, le Data Engineering construit le 
 * <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="20px"> [**PostgreSQL**](https://github.com/MiKL5/PostgreSQL) — La référence open source du relationnel-objet. Garanties **ACID**, modélisation rigoureuse, requêtes SQL avancées : intégrité d'abord, puissance ensuite.
 * <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="SQL Server" height="20px"> [**SQL Server**](https://github.com/MiKL5/SQLserver) — Le SGBD de l'écosystème Microsoft. Administration, procédures stockées et **T-SQL** pour industrialiser la logique métier au plus près des données.
 <!-- * <picture><source media="(prefers-color-scheme: dark)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_white_vertical_2026.png"><source media="(prefers-color-scheme: light)" srcset="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png"><img src="https://mariadb.com/wp-content/uploads/2026/11/mariadb_logo_black_vertical_2026-1.png" alt="MariaDB" height="20"></picture> [**MariaDB**](https://github.com/MiKL5/afpaDev) — Le relationnel open source, fiable et transactionnel (**ACID**) : modélisation et requêtage SQL. -->
-
 ### Bases NoSQL<!-- & stockage en mémoire-->
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="20px"> [**MongoDB**](https://github.com/MiKL5/MongoDB) — Quand le schéma évolue plus vite que les migrations. Documents (modèle en JSON, stockage en BSON) flexibles et pipelines d'**agrégation** pour interroger des données hétérogènes.
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="20px"> **Redis** (_en exploration_) — La vitesse de la mémoire vive (*in-memory*). Cache, sessions et compteurs atomiques en clé-valeur, avec réponses en quelques millisecondes.
+### Bases orientées graphe
+* <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="20px"> [**Neo4j**](https://github.com/MiKL5/docs/neo4j) — Quand la valeur est dans les relations. Modélisation en **graphe de propriétés**, requêtes **Cypher**, contraintes d'unicité, import idempotent et audit d'intégrité.
 
+<br><div align="center"><a href="#"><img src="assets/de.webp" alt="Data Engineering"></a></div><br><br>
 
-<br>
-<a href="#"><img src="assets/de.webp" alt="Data Engineering" width="800"></a><br><br>
-
-<!-- ## **Projets**
-
-### Redis — Stockage en mémoire & cache
-* [**ChronoCache**](projects/chrono-cache) — Déploiement conteneurisé sous Docker (`redis:8-trixie`, persistance AOF), modélisation de clés hiérarchiques (`String` JSON, `Hash`, compteurs atomiques `INCR`), gestion de l'expiration (`TTL`) et inspection non bloquante (`SCAN`)[cite: 2, 3]. -->
+## **Projets**
+### Neo4j — Graphe de connaissances
+* [**NeuroGraph**](https://github.com/MiKL5/neurograph) — Déploiement conteneurisé sous Docker (Neo4j Community), modélisation en graphe de propriétés avec contraintes `UNIQUE` et import idempotent (`MERGE`).
+<!-- ### Redis — Stockage en mémoire & cache
+* [**xxx**](projects/xxx) — Déploiement conteneurisé sous Docker (`redis:8-trixie`, persistance AOF), modélisation de clés hiérarchiques, gestion de l'expiration et inspection non bloquante. -->
 <!-- ### Évolutions Big Data & Calcul Distribué (Feuille de route)
 * **Apache Cassandra** — Base NoSQL distribuée à colonnes larges (haute disponibilité, modélisation orientée requêtes).
 * **Apache Spark** — Moteur de calcul distribué en mémoire déployé sous Docker (traitement batch et connecteurs SGBD). -->
