@@ -1,4 +1,4 @@
-# Redis : fiche de référence<a href="../../"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="64" align="right"></a>
+# Redis : fiche de référence<a href="https://github.com/MiKL5/data-engineering"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="64" align="right"></a>
 
 Redis (**RE**mote **DI**ctionary **S**erver) est un magasin (et une bdd) clé-valeur NoSQL open source, en mémoire. Il sert surtout de cache applicatif ou de base à réponse rapide. Il offre la réplication, le scripting Lua, plusieurs niveaux de persistance et la haute disponibilité.
 -
