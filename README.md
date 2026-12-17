@@ -33,6 +33,7 @@ Là où la Data Science cherche des réponses, le Data Engineering construit le 
 * [**NeuroGraph**](https://github.com/MiKL5/neurograph) — Déploiement conteneurisé sous Docker (Neo4j Community), modélisation en graphe de propriétés avec contraintes `UNIQUE` et import idempotent (`MERGE`).
 ### Redis — Stockage en mémoire & cache
 * [**Chrono Cache**](labs/chrono-cache) — Un cache qui s'efface tout seul. Initiation à **Redis** sous Docker (`redis:8-trixie`, persistance AOF) : clés lisibles, objets en **Hashes** et expiration automatique, pour simuler le cache d'un catalogue de cours et des sessions éphémères.
+* [**Redis Leaderboard Quest**](labs/redis-leaderboard-quest) — Un classement qui se rangea tout seul. Initiation à **Redis** sous Docker Compose (`redis:8-trixie`, persistance AOF) : **Sorted Sets** (`ZADD`, `ZREVRANGE`, `ZINCRBY`), compteurs atomiques et expiration (TTL), pour faire le classement d'un jeu.
 <!-- ### Évolutions Big Data & Calcul Distribué (Feuille de route)
 * **Apache Cassandra** — Base NoSQL distribuée à colonnes larges (haute disponibilité, modélisation orientée requêtes).
 * **Apache Spark** — Moteur de calcul distribué en mémoire déployé sous Docker (traitement batch et connecteurs SGBD). -->
