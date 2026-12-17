@@ -1,0 +1,22 @@
+services:
+  cassandra:
+    image: cassandra:5.0
+    container_name: workshop-cassandra
+    ports:
+      - "127.0.0.1:9042:9042"   # exposé qu'en local (principe de la moindre exposition)
+    environment:
+      CLUSTER_NAME: AtelierDev
+      MAX_HEAP_SIZE: 512M       # limite la RAM de la JVM
+      HEAP_NEWSIZE: 128M
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+      - ./cql:/cql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'DESCRIBE KEYSPACES' >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+
+volumes:
+  cassandra_data:
