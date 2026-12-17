@@ -18,10 +18,11 @@ Là où la Data Science cherche des réponses, le Data Engineering construit le 
 ### Bases NoSQL<!-- & stockage en mémoire-->
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="20px"> [**MongoDB**](https://github.com/MiKL5/MongoDB) — Quand le schéma évolue plus vite que les migrations. Documents (modèle en JSON, stockage en BSON) flexibles et pipelines d'**agrégation** pour interroger des données hétérogènes.
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" height="20"> [**Redis** (_en exploration_)](docs/redis) — La vitesse de la mémoire vive (*in-memory*). Cache, sessions et compteurs atomiques en clé-valeur, avec réponses en quelques millisecondes.
+* <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cassandra/cassandra-original.svg" alt="Cassandra" height="20"> [**Cassandra** (_en exploration_)](docs/cassandra) — Quand les écritures ne doivent jamais s'arrêter. Colonnes larges distribuées, **clé de partition** et **clés de clustering**, modélisation pensée à partir des requêtes plutôt que des entités.
 ### Bases orientées graphe
 * <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="20"> [**Neo4j**](https://github.com/MiKL5/data-engineering/tree/main/docs/neo4j) — Quand la valeur est dans les relations. Modélisation en **graphe de propriétés**, requêtes **Cypher**, contraintes d'unicité, import idempotent et audit d'intégrité.
 
-<br><div align="center"><a href="#"><img src="assets/de.webp" alt="Data Engineering"></a></div><br><br>
+<br><div align="center"><a href="#"><img src="assets/de.webp" alt="Data Engineering" width="60%"></a></div><br><br>
 
 ## **Projets**
 ### Ingestion — Collecte et pipelines ETL
@@ -33,7 +34,9 @@ Là où la Data Science cherche des réponses, le Data Engineering construit le 
 * [**NeuroGraph**](https://github.com/MiKL5/neurograph) — Déploiement conteneurisé sous Docker (Neo4j Community), modélisation en graphe de propriétés avec contraintes `UNIQUE` et import idempotent (`MERGE`).
 ### Redis — Stockage en mémoire & cache
 * [**Chrono Cache**](labs/chrono-cache) — Un cache qui s'efface tout seul. Initiation à **Redis** sous Docker (`redis:8-trixie`, persistance AOF) : clés lisibles, objets en **Hashes** et expiration automatique, pour simuler le cache d'un catalogue de cours et des sessions éphémères.
-* [**Redis Leaderboard Quest**](labs/redis-leaderboard-quest) — Un classement qui se rangea tout seul. Initiation à **Redis** sous Docker Compose (`redis:8-trixie`, persistance AOF) : **Sorted Sets** (`ZADD`, `ZREVRANGE`, `ZINCRBY`), compteurs atomiques et expiration (TTL), pour faire le classement d'un jeu.
+* [**Leaderboard Quest**](labs/redis-leaderboard-quest) — Un classement qui se rangea tout seul. Initiation à **Redis** sous Docker Compose (`redis:8-trixie`, persistance AOF) : **Sorted Sets** (`ZADD`, `ZREVRANGE`, `ZINCRBY`), compteurs atomiques et expiration (TTL), pour faire le classement d'un jeu.
+### Cassandra — Base distribuée à colonnes larges
+* [**Mood Lens**](labs/cassandra-mood-lens) — Un journal qui s'oublie tout seul. Initiation à **Apache Cassandra** sous Docker Compose (`cassandra:5.0`) : modélisation orientée requêtes (clé de partition composite, ordre de clustering), dénormalisation volontaire, batchs journalisés et expiration automatique (**TTL**). Un journal d'humeur et un catalogue de métadonnées photographiques, avec pseudonymisation par HMAC et droit à l'effacement (**RGPD**).
 <!-- ### Évolutions Big Data & Calcul Distribué (Feuille de route)
 * **Apache Cassandra** — Base NoSQL distribuée à colonnes larges (haute disponibilité, modélisation orientée requêtes).
 * **Apache Spark** — Moteur de calcul distribué en mémoire déployé sous Docker (traitement batch et connecteurs SGBD). -->
