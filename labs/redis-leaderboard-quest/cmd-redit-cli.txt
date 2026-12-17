@@ -1,0 +1,59 @@
+1_ Lancerr Redis
+docker run -d --name redis-leaderboard-quest -p 6379:6379 redis:latest
+
+2_ Ouvrir la console
+docker exec -it redis-leaderboard-quest redis-cli
+
+Le terminall renvoie `127.0.0.1:6379>`
+
+3_ Ajouter les joueurs
+ZADD classement 1500 "Alice"
+ZADD classement 2300 "Victor"
+ZADD classement 1800 "Chloe"
+ZADD classement 1800 "Rob"
+
+'S' est pris pour les ensembles simples dont 'Z' pour Z-buffer et 'ADD' pour ajouter.
+
+3bis_ Renommé  Chloé en Chloe
+Redis n'a rien pour renommer donc :
+Il faut recréer par dessus
+
+4_ Afficher le classemment
+ZREVRANGE classement 0 -1 WITHSCORES
+
+5_ Jouer
+ZINCRBY classement 1000 "Alice"
+ZREVRANK classement "Alice"
+ZCOUNT classement 1500 2000
+ZREVRANGE classement 0 0
+
+`ZINCRBY` ajoute 1000 points à Alice. Elle passe à 2500 et prend la première place.
+`ZREVRANK` renvoie le rang d'Alice, en commençant à 0.
+`ZCOUNT` compte les joueurs dont le score est compris entre 1500 et 2000.
+`ZREVRANGE` classement 0 0 affiche le champion.
+
+6_ Ajouter un commpteur de partie
+SET parties 0
+INCR parties
+INCRBY parties 10
+GET parties
+
+7_ Gérer l'expiration & la percistance
+SET bonus "double_xp" EX 30
+TTL bonus
+# La cla disparaît après 30 secondes
+
+8_ Sortir
+exit
+
+9_ Supprimer le conteneur même s'il tourne (-f force son arrêt)
+docker rm -f redis-leaderboard-quest
+
+10_ En créer & démarrer un nouveau
+docker run -d --name redis-leaderboard-quest -p 6379:6379 -v redis-data:/data -e REDIS_ARGS="--appendonly yes" redis:latest
+
+docker run -d --name redis-leaderboard-quest ... crée et démarre un nouveau conteneur en arrière-plan. Il affiche son identifiant (dee507db...).
+-p 6379:6379                                     publie le port sur toutes les interfaces de la machine, pas seulement sur 127.0.0.1.
+-v redis-data:/data                              monte un volume nommé redis-data sur /data. Ce n'est pas celui de Compose, qui s'appelle redis-leaderboard-quest_redis-data.
+-e REDIS_ARGS="--appendonly yes"                 passe une variable d'environnement.
+redis:latest                                     est l'image
